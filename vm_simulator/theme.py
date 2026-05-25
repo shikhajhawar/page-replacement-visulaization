@@ -1,0 +1,25 @@
+THEME = {
+    "bg": "#070b11",
+    "bg2": "#0b1320",
+    "panel": "#101924",
+    "panel2": "#152232",
+    "panel3": "#1b2b3d",
+    "dark": "#05080d",
+    "steel": "#29394b",
+    "steel2": "#35495f",
+    "border": "#40566c",
+    "border_hot": "#42c8d7",
+    "text": "#e2edf5",
+    "muted": "#8fa3b7",
+    "subtle": "#5f7286",
+    "cyan": "#42c8d7",
+    "cyan2": "#1f8291",
+    "green": "#68c29b",
+    "amber": "#d49a3a",
+    "orange": "#c86d32",
+    "red": "#d65353",
+    "violet": "#7f8cff",
+    "grid": "#263646",
+}
+
+ALGORITHMS = ["FIFO", "LRU", "Optimal", "Second Chance"]
